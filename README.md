@@ -2,6 +2,8 @@
 
 [Русский](#ru) · [English](#en)
 
+[AI-Universe · Обзор исследований](https://github.com/pashashtarskiy/project-1703/blob/main/RESEARCH-OVERVIEW.md#ru) · [Research Overview](https://github.com/pashashtarskiy/project-1703/blob/main/RESEARCH-OVERVIEW.md#en) · [Повторить проверку AIMMS / Reproduce the AIMMS finding](https://github.com/pashashtarskiy/project-1703/blob/main/RESEARCH-OVERVIEW.md#repeat)
+
 <a id="ru"></a>
 
 ## Разные умы. Общее будущее.
